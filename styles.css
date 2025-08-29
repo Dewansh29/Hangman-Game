@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+}
+
+#game-container {
+    text-align: center;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #333;
+}
+
+#question-area {
+    margin: 20px 0;
+}
+
+#answer-display {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    font-size: 2em;
+    margin-top: 10px;
+}
+
+.letter-space {
+    border-bottom: 2px solid #333;
+    width: 30px;
+    text-align: center;
+}
+
+#keyboard {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    gap: 5px;
+    margin-top: 20px;
+}
+
+.key {
+    padding: 10px;
+    font-size: 1.2em;
+    cursor: pointer;
+    background-color: #ddd;
+    border: none;
+    border-radius: 4px;
+}
+
+.key:disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+}
+
+#game-info {
+    margin-top: 20px;
+}
+
+#life-counter {
+    font-size: 1.2em;
+    color: #e74c3c;
+}
+
+#game-message {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #27ae60;
+}
+
+#reset-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1em;
+    background-color: #3498db;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
